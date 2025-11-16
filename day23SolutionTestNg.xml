@@ -1,0 +1,17 @@
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd" >
+<suite name="OrangeHRM-POM" verbose="1">
+  <parameter name="baseUrl" value="https://opensource-demo.orangehrmlive.com/"/>
+  <test name="All">
+    <groups>
+      <!-- run only smoke: include name="smoke" -->
+      <!-- run only regression: include name="regression" -->
+      <run>
+        <include name="smoke"/>
+        <include name="regression"/>
+      </run>
+    </groups>
+    <classes>
+      <class name="tests.OrangeHRMTests"/>
+    </classes>
+  </test>
+</suite>

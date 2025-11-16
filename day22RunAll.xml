@@ -1,0 +1,9 @@
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd" >
+<suite name="LoginSuite" verbose="1" parallel="false">
+  <parameter name="baseUrl" value="https://www.saucedemo.com/"/>
+  <test name="DP-Login" parallel="methods" thread-count="4">
+    <classes>
+      <class name="day22.LoginDPTest"/>
+    </classes>
+  </test>
+</suite>
